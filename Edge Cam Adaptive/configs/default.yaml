@@ -1,0 +1,6 @@
+target_ms: 33.3 # ~30 FPS budget
+delta_up: 5.0
+delta_down: 8.0
+min_hold_frames: 8
+configs: [["n",480],["n",640],["s",640],["m",640]]
+confidence: 0.25

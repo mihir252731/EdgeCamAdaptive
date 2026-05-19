@@ -1,0 +1,10 @@
+ultralytics==8.2.100
+opencv-python>=4.8
+torch>=2.2
+torchvision>=0.17
+numpy>=1.26
+matplotlib>=3.8
+pyyaml>=6.0
+pycocotools>=2.0.7
+scikit-learn>=1.4
+pandas>=2.2
